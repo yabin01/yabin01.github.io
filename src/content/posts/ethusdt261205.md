@@ -1,8 +1,9 @@
 ---
 title: 2026年12月05日ETHUSDT走势分析
+description: 当前处于下跌末期，此时大级别做多为时尚早。
 pubDate: 2026-12-05
 category: 交易
-tags: []
+tags: ["走势分析", "ETHUSDT"]
 draft: false
 ---
 

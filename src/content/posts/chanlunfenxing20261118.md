@@ -3,7 +3,7 @@ title: 缠论：分型结构的心理因素
 description: 整理自教你炒股票第82课
 pubDate: 2026-11-18
 category: 交易
-tags: []
+tags: ["缠论解读", "分型"]
 draft: false
 ---
 ### 分型是怎么形成的
@@ -66,3 +66,4 @@ draft: false
 ---
 
 ChingYuan | Nov 18，2026  23:50(utc+8)
+
